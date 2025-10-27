@@ -1,9 +1,3 @@
-# Flutter Riverpod Flavors Template
+# MyTravaly
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-This project is initial setup template with riverpod, freezed and flutter hooks.
+Screening task for Flutter position at MyTravaly.
