@@ -1,0 +1,1 @@
+flutter pub run flutter_flavorizr -p android:flavorizrGradle,android:buildGradle,android:androidManifest,flutter:flavors,ios:podfile,ios:xcconfig,ios:buildTargets,ios:schema,ios:plist

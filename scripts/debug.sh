@@ -1,0 +1,1 @@
+flutter build apk --debug --flavor development -t lib/app/flavors/main_development.dart
