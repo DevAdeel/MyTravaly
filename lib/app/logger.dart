@@ -16,7 +16,7 @@ base class ProviderLogger extends ProviderObserver {
     final stack = StackTrace.current.toString().split("#");
 
     final updatedArray = stack
-      ..removeWhere((element) => !element.contains("flutter_hooks_template"))
+      ..removeWhere((element) => !element.contains("my_travaly"))
       ..removeAt(0)
       ..join("\n");
 

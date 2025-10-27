@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:go_router/go_router.dart';
 import 'package:my_travaly/core/extensions.dart';
 import 'package:my_travaly/generated/assets.dart';
+import 'package:my_travaly/src/navigation/router.dart';
 import 'package:my_travaly/src/ui/widgets/typography.dart';
 
 class AuthPage extends StatelessWidget {
@@ -31,6 +33,7 @@ class AuthPage extends StatelessWidget {
               label: const Text('Sign in with Google'),
               onPressed: () {
                 context.toast('You are logged in successfully');
+                context.pushReplacementNamed(routeHomePage);
               },
             ),
           ],

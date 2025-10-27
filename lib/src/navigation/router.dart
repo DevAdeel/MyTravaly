@@ -1,10 +1,11 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_keyboard_visibility/flutter_keyboard_visibility.dart';
 import 'package:go_router/go_router.dart';
 import 'package:my_travaly/src/ui/screens/auth/auth_page.dart';
+import 'package:my_travaly/src/ui/screens/home/home_page.dart';
 
 const routeInitial = '/';
+const routeHomePage = '/homepage';
 
 final rootNavKey = GlobalKey<NavigatorState>(debugLabel: "Root Nav Key");
 
@@ -15,8 +16,12 @@ final router = GoRouter(
     GoRoute(
       path: routeInitial,
       name: routeInitial,
-      pageBuilder: (context, state) =>
-          const NoTransitionPage(child: AuthPage()),
+      pageBuilder: (context, state) => const MaterialPage(child: AuthPage()),
+    ),
+    GoRoute(
+      path: routeHomePage,
+      name: routeHomePage,
+      pageBuilder: (context, state) => const MaterialPage(child: HomePage()),
     ),
   ],
 );
