@@ -2,8 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_keyboard_visibility/flutter_keyboard_visibility.dart';
 import 'package:go_router/go_router.dart';
-
-import '../ui/screens/initial_page.dart';
+import 'package:my_travaly/src/ui/screens/auth/auth_page.dart';
 
 const routeInitial = '/';
 
@@ -17,7 +16,7 @@ final router = GoRouter(
       path: routeInitial,
       name: routeInitial,
       pageBuilder: (context, state) =>
-          const NoTransitionPage(child: InitialPage()),
+          const NoTransitionPage(child: AuthPage()),
     ),
   ],
 );
